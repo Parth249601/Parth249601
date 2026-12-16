@@ -1,6 +1,6 @@
 # Hi, I'm Parth 👋
 
-Chemical Engineering @ IIT Bombay (Institute Rank 1, 9.85 CPI), with a dual minor in CS and AI & Data Science.
+Chemical Engineering @ IIT Bombay (Institute Rank 1), with a dual minor in CS and AI & Data Science.
 I build at the intersection of **machine learning** and **systems**: from RL-trained speech models with a custom CUDA engine to agentic apps and production backends.
 
 ---
