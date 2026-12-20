@@ -17,7 +17,6 @@ I build at the intersection of **machine learning** and **systems**: from RL-tra
 
 - **Live Hindi → English interpreter** (Inter IIT 15.0, Sarvam AI): speaks English about 3 s behind the speaker
   - 130+ training runs across 9 method families; RL lifted XCOMET 0.751 → 0.781 and cut lag 5.35 → 3.20 s
-  - Wrote a C/CUDA engine with CUDA graphs and fused kernels: 28–41x faster RL rollouts, H100 step 24.3 → 6.35 ms
 - **Study Diary**: desktop app that turns ML study logs into a knowledge graph, with a Claude agent proposing edits
   - TypeScript MCP server with 12 tools; 742 unit tests at 98% line coverage
 - **TerraStack** (SWE intern): 5-agent site-selection analyst and a PostGIS ETL over 733 districts
